@@ -8,7 +8,7 @@ class Mads < Formula
   sha256 "bfd50027566cc85a46f036fe5d0f2ee3c54d1c6e581e013a4f92cb63249560ba"
   license "BSD-3-Clause"
 
-  # The jars target Java 8 bytecode, so any current JDK runs them.
+  # Since 6.0 the jars need Java 21 or later; Homebrew's openjdk is the latest release.
   depends_on "openjdk"
 
   def install

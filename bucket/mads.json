@@ -13,7 +13,7 @@
         ]
     },
     "notes": [
-        "MADS V5 requires a Java JDK (8 or later). If you do not have one:",
+        "MADS V5 requires a Java JDK 21 or later. If you do not have one:",
         "  scoop bucket add java",
         "  scoop install java/temurin-lts-jdk",
         "Verify the installation with: mads --version"

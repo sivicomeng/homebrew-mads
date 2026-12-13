@@ -1,7 +1,7 @@
 # MADS V5 CLI — Homebrew tap & Scoop bucket
 
 Paquetes de instalación de la herramienta de línea de comandos MADS V5.
-Requiere un JDK 8 o superior.
+Requiere un JDK 21 o superior (desde la 6.0; la 5.1 funcionaba con Java 8).
 
 > **¿Ya tienes `mads` instalado con `git clone`?** Quítalo antes, o seguirá
 > ejecutándose en lugar del nuevo: en macOS/Linux `sudo rm /usr/local/bin/mads`
@@ -27,8 +27,8 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 irm get.scoop.sh | iex
 
 scoop install git                           # Scoop necesita Git para añadir buckets
-scoop bucket add java                       # solo si no tienes un JDK
-scoop install java/temurin-lts-jdk          # solo si no tienes un JDK
+scoop bucket add java                       # solo si no tienes un JDK 21 o superior
+scoop install java/temurin-lts-jdk          # solo si no tienes un JDK 21 o superior
 scoop bucket add mads https://github.com/sivicomeng/homebrew-mads
 scoop install mads/mads
 mads --version
