@@ -36,6 +36,21 @@ mads --version
 
 Actualizar: `scoop update mads`
 
+## Versión 5.1
+
+El CLI 6.0 también genera y publica módulos 4.6 y 5.1 (igual que el 5.1), pero
+necesita Java 21 en el equipo de desarrollo. Si no puedes usarlo, la 5.1 sigue
+disponible (`5.1.0-b20261019`). Instala el `mads` de una sola versión a la vez:
+
+| | Instalar la 5.1 | Volver a la 6.0 |
+|---|---|---|
+| Homebrew | `brew uninstall mads`<br>`brew trust --formula sivicomeng/mads/mads51`<br>`brew install sivicomeng/mads/mads51` | `brew uninstall mads51`<br>`brew install mads` |
+| Scoop | `scoop uninstall mads`<br>`scoop install mads/mads@5.1.0-b20261019`<br>`scoop hold mads` | `scoop unhold mads`<br>`scoop update mads` |
+| Zip | [release v5.1.0-b20261019](https://github.com/sivicomeng/homebrew-mads/releases/tag/v5.1.0-b20261019) | |
+
+El CLI 5.1 avisa de que hay una versión nueva; `MADS_NO_UPDATE_CHECK=1` lo oculta.
+No ejecutes `mads --update` con la 5.1.
+
 ## Publicar una versión nueva
 
 Se hace desde el repo privado `madsv5-platform` con `mads-tool/scripts/deploy.sh`,
