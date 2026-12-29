@@ -3,9 +3,9 @@
 class Mads < Formula
   desc "Command-line tool for building modular MADS V5 applications"
   homepage "https://mads.sivicom.cat/"
-  url "https://github.com/sivicomeng/homebrew-mads/releases/download/v6.0.0-b20261229/mads-6.0.0-b20261229.zip"
-  version "6.0.0-b20261229"
-  sha256 "6f4baca85ca0458a986c1f657a4e0769508e51d7efcc554d231ee5fec6ac8a85"
+  url "https://github.com/sivicomeng/homebrew-mads/releases/download/v6.0.0-b20261229a/mads-6.0.0-b20261229a.zip"
+  version "6.0.0-b20261229a"
+  sha256 "4766aae0a86606bbc8815481e070bb2d75ff43a3c4ac74a2805f2074f2c1ce0a"
   license "BSD-3-Clause"
 
   # Since 6.0 the jars need Java 21 or later; Homebrew's openjdk is the latest release.

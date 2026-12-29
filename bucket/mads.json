@@ -1,11 +1,11 @@
 {
-    "version": "6.0.0-b20261229",
+    "version": "6.0.0-b20261229a",
     "description": "MADS V5 Command Line Tool for building modular applications",
     "homepage": "https://mads.sivicom.cat/",
     "license": "BSD-3-Clause",
-    "url": "https://github.com/sivicomeng/homebrew-mads/releases/download/v6.0.0-b20261229/mads-6.0.0-b20261229.zip",
-    "hash": "6f4baca85ca0458a986c1f657a4e0769508e51d7efcc554d231ee5fec6ac8a85",
-    "extract_dir": "mads-6.0.0-b20261229",
+    "url": "https://github.com/sivicomeng/homebrew-mads/releases/download/v6.0.0-b20261229a/mads-6.0.0-b20261229a.zip",
+    "hash": "4766aae0a86606bbc8815481e070bb2d75ff43a3c4ac74a2805f2074f2c1ce0a",
+    "extract_dir": "mads-6.0.0-b20261229a",
     "bin": "bin\\mads.bat",
     "suggest": {
         "JDK": [
